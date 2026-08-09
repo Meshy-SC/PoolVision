@@ -1,82 +1,77 @@
-# Privacy Policy for PoolVision
+# PoolVision Privacy Policy
 
-**Last updated: 9 August 2026**
+**Last Updated:** August 9, 2026
 
-## The short version
+## Summary
 
-PoolVision does not collect your data. There is no account to create, no sign-in, no analytics, no tracking, and no advertising. The app does not send any information about you anywhere, because it does not connect to the internet at all.
+PoolVision does not collect your data. There is no account to create, no sign-in, no analytics, no tracking, and no advertising. The app makes no network connections at all — every feature works offline.
 
 Your game progress is saved on your device and stays there.
 
----
-
-## Who this policy covers
-
-This policy applies to the PoolVision app for iPhone, iPad, Mac, and Apple Vision Pro, published by **[YOUR NAME OR COMPANY]** ("we", "us").
-
-## Information we collect
+## Information We Collect
 
 **None.** We do not collect, receive, store, or transmit any personal information about you.
 
-We do not ask for your name, email address, phone number, date of birth, location, contacts, photos, or any other personal detail. The app requests no system permissions and shows no permission prompts.
+We do not collect your name, email address, phone number, date of birth, location, contacts, or photos. The app requests no system permissions, so you will never see a permission prompt from PoolVision.
 
-## Information stored on your device
+## Information Stored on Your Device
 
-To let you pick up where you left off, PoolVision saves a small amount of game data locally using the standard iOS/macOS preferences system:
+So you can pick up where you left off, PoolVision saves a small amount of game data locally using Apple's standard preferences system:
 
 - Your in-game coin balance
 - Which cues you own
 - Which cue you have selected
 
-This data never leaves your device. We cannot see it, and it is not backed up to any server we control. If your device backs up to iCloud, this data is included in that backup under your own Apple Account, governed by Apple's privacy policy rather than ours.
+That's the complete list. This data never leaves your device, and we have no way to see it.
 
-**Deleting the app deletes this data permanently.** There is no copy elsewhere, so uninstalling means your progress cannot be recovered.
+PoolVision does not use iCloud sync, so your progress is not copied between your devices. If you back your device up — to iCloud or to a computer — this data is included in that backup under your own Apple Account, governed by Apple's privacy policy rather than ours.
 
-## Internet connections
+**Deleting the app deletes this data permanently.** There is no copy on any server, so uninstalling means your progress cannot be recovered unless you restore a device backup made while the app was installed.
 
-This version of PoolVision makes no network requests. Every feature works entirely offline. The app contains no third-party SDKs, no advertising libraries, and no analytics frameworks.
+## Network Connections
+
+This version of PoolVision makes no network requests. It contains no third-party SDKs, no advertising libraries, and no analytics frameworks.
 
 ## Tracking
 
-We do not track you. PoolVision does not use the Advertising Identifier (IDFA), does not fingerprint your device, does not share data with data brokers, and does not participate in any advertising network. You will never see an App Tracking Transparency prompt from this app, because there is nothing to ask about.
+We do not track you. PoolVision does not use the Advertising Identifier (IDFA), does not fingerprint your device, and does not share data with data brokers or advertising networks. You will never see an App Tracking Transparency prompt from this app, because there is nothing to ask about.
 
-## Information Apple provides to us
+## Information Apple Provides to Us
 
-Although we collect nothing directly, Apple gives all developers some information about their apps. You should know about it:
+We collect nothing directly, but Apple gives every developer some information about their app. You should know what that covers:
 
-- **Aggregated App Analytics.** If you have opted in to share analytics with developers in your device settings, Apple may include your usage in anonymous, aggregated statistics such as total downloads, crash counts, and session numbers. These are group totals. We cannot identify you or any individual from them.
-- **Crash reports.** If you have opted in to sharing crash data, Apple may send us anonymised technical reports about a crash — what the app was doing when it stopped. These contain no personal information.
-- **App Store transactions.** Apple handles all App Store activity. We receive only aggregate sales and download figures, never your payment details or identity.
+- **Aggregated analytics.** If you have opted in to sharing analytics with developers, Apple may include your usage in anonymous group totals such as downloads, sessions, and crash counts. We cannot identify you or any individual from them.
+- **Crash reports.** If you have opted in to sharing crash data, Apple may send us anonymised technical reports describing what the app was doing when it stopped. These contain no personal information.
+- **App Store activity.** Apple handles all App Store transactions. We receive only aggregate download figures, never your identity or payment details.
 
-All of the above is controlled by Apple and by your own device settings, and is covered by [Apple's Privacy Policy](https://www.apple.com/legal/privacy/). You can change what you share at any time in **Settings → Privacy & Security → Analytics & Improvements**.
+All of this is controlled by Apple and by your own device settings, and is covered by [Apple's Privacy Policy](https://www.apple.com/legal/privacy/). You can change what you share at any time in **Settings → Privacy & Security → Analytics & Improvements**.
 
-## Children's privacy
+## Children's Privacy
 
-PoolVision is suitable for all ages and rated 4+. Because we collect no data whatsoever, we collect no data from children. The app contains no advertising, no external links, no chat, and no user-generated content.
+PoolVision is suitable for all ages and rated 4+. Because we collect no data at all, we collect no data from children. The app contains no advertising, no chat, no user-generated content, and no external links other than to this policy and our support page. It complies with COPPA.
 
-## Your rights
+## Your Control and Your Rights
 
-Privacy laws such as the GDPR (Europe/UK) and the CCPA (California) give you rights to access, correct, export, or delete the personal data a company holds about you. We hold no personal data about you, so there is nothing for us to disclose, correct, export, or delete. Any data the app created is on your device and under your control — deleting the app removes it.
+Privacy laws such as the GDPR (Europe and the UK) and the CCPA (California) give you the right to access, correct, export, or delete personal data a company holds about you. We hold no personal data about you, so there is no account to close, no consent to revoke, and no deletion request to send us.
 
-## Third parties
+Any data the app created is on your device and under your control. Deleting the app removes it.
 
-We do not share, sell, rent, or disclose your information to anyone, because we do not have any. PoolVision integrates no third-party services.
+## Third-Party Services
 
-## Changes to this policy
+None. PoolVision integrates no third-party services, and we do not share, sell, or disclose your information to anyone — because we do not have any.
 
-If we add features that change how data is handled — for example online multiplayer, which would involve Apple's Game Center, or in-app purchases, which Apple processes — we will update this policy before that version is released, and change the "Last updated" date at the top. Substantial changes will be noted in the app's release notes on the App Store.
+## Changes to This Policy
 
-We recommend checking this page when the app receives a major update.
+If we add features that change how data is handled — for example online multiplayer, which would use Apple's Game Center, or in-app purchases, which Apple processes — we will update this policy before that version is released and change the "Last Updated" date above. Significant changes will also be noted in the App Store release notes.
 
 ## Contact
 
 Questions about this policy, or about privacy in PoolVision:
 
-**[YOUR SUPPORT EMAIL]**
+**davinci.dalhi@gmail.com**
 
-We aim to reply within a few business days.
+We aim to respond within 48 hours.
 
 ---
 
-*This policy is governed by the laws of [YOUR COUNTRY/JURISDICTION].*
-
+*PoolVision is developed by Meshy SC.*
