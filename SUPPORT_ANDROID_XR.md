@@ -1,0 +1,40 @@
+# PoolVision Support — Android XR
+
+PoolVision is a pool and billiards game for Android XR devices, published by Meshy on Google Play.
+Contact: **davinci.dalhi@gmail.com** — we answer within 48 hours.
+
+## Playing
+
+PoolVision opens as a window in your space. Look and pinch (or point with your hand or a controller) to press, and pinch and move to drag.
+
+- **Aim:** drag on the felt; the cue follows your pointer.
+- **Power:** drag down on the power gauge on the left, or pull the cue back, then let go to strike.
+- **Spin:** drag the red ring on the cue ball at the top right: high for follow, low for draw, sides for English.
+- **Ball in hand:** after a foul, drag the cue ball where you want it. After a foul on the break it must stay behind the line.
+- **Calling a pocket:** on tables that require it, press the pocket. You can change your call until you strike.
+- **Pause:** the pause button at the top left, or Back.
+- With a keyboard connected, the space bar takes the shot.
+
+## Modes
+
+- **Practice:** a free match where you play both sides.
+- **Play vs AI:** a free match against the computer, from Easy to Very Hard.
+- **The tables:** ten tables, from 50 to 15,000,000 coins. Pay the entry fee, beat the computer opponent, win the prize, and unlock the next table.
+
+## Coins
+
+- You start with 1,000 coins, and you can collect 250 free coins every day (the gift on the menu).
+- You win coins at the tables. The prize of every table is shown before you play.
+- You can buy coin packs in the Cues screen, under Coins. Coins are spent on table fees and cues, inside the game only. They have no value outside it and can never be exchanged for money.
+
+## Purchases
+
+- If a purchase was interrupted, PoolVision delivers it the next time it starts. You can also choose **Settings → Restore Purchases**.
+- Coins are a currency: once a pack is delivered, its coins are part of your saved game. Coins you have already spent are not restored.
+- Your saved game, coins included, lives on your device. If backup is on for your Google account, Android backs it up and it comes back when you install PoolVision again; without backup, uninstalling the app deletes it.
+- Coins, cues and tables in PoolVision on other platforms stay there. Nothing transfers between platforms.
+- For a refund, see Google Play's refund policy: [support.google.com/googleplay/answer/2479637](https://support.google.com/googleplay/answer/2479637).
+
+## Privacy
+
+See the [PoolVision privacy policy for Android XR](PRIVACY_POLICY_ANDROID_XR.md).
