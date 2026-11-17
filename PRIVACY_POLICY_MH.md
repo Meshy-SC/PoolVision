@@ -2,20 +2,20 @@
 
 - **App:** PoolVision (on the Meta Horizon Store)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** November 14, 2026
+- **Last updated:** November 17, 2026
 
 ---
 
 ## Summary
 
-PoolVision has no accounts, no servers, no advertising and no analytics. Your coins, cues, tables and settings stay on your headset. We cannot see them.
-
-PoolVision is free to download and sells coin packs through the Meta Horizon Store. For this, it uses two Meta Horizon platform features, which involve data from your Meta account:
+PoolVision is free to download and sells coin packs through the Meta Horizon Store. To do this, **PoolVision collects and processes the following user data** through two Meta Horizon platform features:
 
 - your **Meta user ID** for this app (Meta's "User ID" feature)
-- your **PoolVision purchases** (Meta's "In-app purchases and/or downloadable content" feature)
+- your **PoolVision in-app purchase data**: which coin packs you bought and whether each one has been delivered (Meta's "In-app purchases and/or downloadable content" feature)
 
-The app uses this data only to deliver the coins you bought. It also checks with Meta that your copy of the app came from the Meta Horizon Store. Any user can ask us to delete their data at any time. Section 7 explains how.
+PoolVision uses this data only to show you the coin pack prices, let you buy coin packs, and deliver the coins you bought. It also checks with Meta that your copy of the app came from the Meta Horizon Store. Your game progress (coins, cues, tables, settings) is stored on your headset.
+
+Any user can ask us to delete their data at any time, free of charge. Section 7 explains how.
 
 ---
 
@@ -34,8 +34,8 @@ This policy covers PoolVision on Meta Quest headsets running Meta Horizon OS (Me
 ### 2.1 Your Meta user ID (Meta "User ID" feature)
 
 - **What it is:** the number Meta uses to identify your Meta account inside PoolVision. It is not your username. Meta gives each app a different number for the same person, so this one cannot identify you in other apps.
-- **How it is used:** when PoolVision asks Meta for the prices of the coin packs, opens Meta's checkout, or marks a coin pack as delivered, the Meta Horizon Platform SDK makes the request for your signed-in Meta account. Meta uses your user ID to find and record your purchases.
-- The app itself does not read, display, save or send this ID. It is used only between Meta Horizon OS and Meta's servers.
+- **How it is processed:** PoolVision processes your user ID through the Meta Horizon Platform SDK every time it asks Meta for the prices of the coin packs, opens Meta's checkout, checks your purchases, or marks a coin pack as delivered. Meta uses it to find and record your purchases for your Meta account.
+- **What it is used for:** only for in-app purchases and the ownership check (section 2.3). It is not used for advertising, profiling or anything else, and it is not shown in the app.
 
 ### 2.2 Your PoolVision purchases (Meta "In-app purchases and/or downloadable content" feature)
 
@@ -43,17 +43,17 @@ Coins are PoolVision's in-game currency. You start with 1,000 coins, can collect
 
 What happens:
 
-- **What the app receives from Meta:** the prices of the coin packs in your currency, and an identifier for each coin pack you buy.
+- **What is collected:** the prices of the coin packs in your currency, the identifier (SKU) of each coin pack you buy, and whether it has been delivered.
 - **How it is used:** to add the coins of each pack to your balance exactly once, and then to tell Meta that the pack was delivered. If a purchase is interrupted, the app delivers it the next time it starts, or when you choose **Settings → Restore Purchases**.
-- **Payment** happens entirely in Meta's own checkout. We never see or receive your payment details, your name, your email address or your billing address.
+- **Payment** happens entirely in Meta's own checkout, run by Meta. Your payment details, name, email address and billing address stay with Meta.
 
 ### 2.3 Ownership check (entitlement)
 
-When the app starts, it asks Meta Horizon OS whether your Meta account is entitled to PoolVision. It gets back a yes or no answer, which is used only for this check and is not saved or sent anywhere.
+When the app starts, it asks Meta Horizon OS whether your Meta account is entitled to PoolVision. It gets back a yes or no answer, which is used only for this check.
 
 ### 2.4 Controllers and hands
 
-PoolVision is a window (a "panel") in your headset. Meta Horizon OS turns your controller or hand pointer into taps and drags on that window, as on a touch screen: the app only receives where on its window you point, press and drag, so that you can aim, set the power and spin, call pockets and press buttons. This is used on the spot and is never saved or sent. The app does not read your head position, your hands, your room or any camera image.
+PoolVision is a window (a "panel") in your headset. Meta Horizon OS turns your controller or hand pointer into taps and drags on that window, as on a touch screen: the app only receives where on its window you point, press and drag, so that you can aim, set the power and spin, call pockets and press buttons. This input is used only while you play.
 
 ### 2.5 Emails you send us
 
@@ -61,9 +61,9 @@ If you email us for support or to request deletion, we receive your email addres
 
 ---
 
-## 3. Data That Stays on Your Headset
+## 3. Data Stored on Your Headset
 
-To keep your game going, the app saves the following in its private storage on your headset. **It never leaves your headset (except in Meta's cloud backup, below), and we cannot see it.**
+To keep your game going, the app stores the following in its private storage on your headset:
 
 - Your coin balance, the cues you own and the cue you play with
 - The tables you have unlocked, and when you last collected the daily coins
@@ -76,26 +76,18 @@ Coins, cues and tables on PoolVision for Apple devices are separate: nothing is 
 
 ---
 
-## 4. Data We Do Not Collect
+## 4. Crash Reports
 
-We collect nothing beyond what sections 2 and 3 describe. In particular, PoolVision does **not** collect:
-
-- Your name, email address or phone number (unless you email us, as in section 2.5)
-- Your payment details
-- Hardware serial numbers or advertising identifiers
-- Location, whether precise or approximate
-- Usage analytics or telemetry
-- Camera images, room data, recordings or voice
-
-The app contains no analytics or crash-reporting code. If the app crashes, Meta Horizon OS may report it to Meta, and Meta's developer dashboard then shows us the technical details: the headset model, the Meta Horizon OS and app versions, and where in the code the crash happened.
+If the app crashes, Meta Horizon OS may report it to Meta, and Meta's developer dashboard then shows us the technical details: the headset model, the Meta Horizon OS and app versions, and where in the code the crash happened. We use them only to fix the problem.
 
 ---
 
 ## 5. Where Your Data Is Stored and Who Can Access It
 
 - **Your Meta user ID and your purchases** are stored by **Meta** on Meta's servers, as part of your Meta account, under [Meta's Privacy Policy](https://www.meta.com/legal/privacy-policy/).
-- PoolVision has **no servers, no database and no user accounts** of its own. We (the developer) do not receive your user ID or your list of purchases. Meta's developer dashboard shows us the sales figures of our coin packs and the crash details described in section 4.
-- We do not use any data processors, service providers or partners that can access this data.
+- **Your game progress** (section 3) is stored on your headset, and in Meta's cloud backup if you have it turned on.
+- PoolVision has no servers of its own. The developer can see, in Meta's developer dashboard, the sales of our coin packs and the crash details described in section 4.
+- No data processors, service providers or partners other than Meta have access to this data.
 
 ---
 
@@ -103,7 +95,7 @@ The app contains no analytics or crash-reporting code. If the app crashes, Meta 
 
 | Data | How long it is kept |
 |---|---|
-| Meta user ID | Not saved by the app. |
+| Meta user ID | Processed for each purchase request; kept by Meta as part of your Meta account. |
 | Your purchases | On your Meta account, kept by Meta under Meta's Privacy Policy. |
 | Data on your headset (section 3) | Until you uninstall the app. |
 | Emails you send us | While we handle your request (section 2.5). |
@@ -118,13 +110,11 @@ The app contains no analytics or crash-reporting code. If the app crashes, Meta 
 
 You can delete it yourself, immediately: **uninstalling PoolVision** permanently deletes all of the app's data from your headset. If cloud backup is on, turn it off for PoolVision in your headset's settings first, or the backup can restore it when you install the app again.
 
-### Data held by Meta
+### Your user ID and purchase data
 
-Your purchases are part of your Meta account. You can manage or delete the data Meta holds about your Meta account with Meta's own tools, described in [Meta's Privacy Policy](https://www.meta.com/legal/privacy-policy/). We hold no copy of this data.
+Email **davinci.dalhi@gmail.com** with the subject **"Data deletion request"**, from any email address, and tell us which data you want deleted. Within **30 days** we delete all data we hold about you, including any emails you have sent us, guide you through deleting the data stored on your headset and in Meta's cloud backup, and confirm the deletion to you by email.
 
-### Ask us
-
-Email **davinci.dalhi@gmail.com** with the subject **"Data deletion request"**. Within **30 days**, we delete any emails you have sent us, help you remove the data described above, and confirm the deletion to you by email.
+Your user ID and purchase records are also part of your Meta account. You can delete them, together with your Meta account data, with Meta's own tools described in [Meta's Privacy Policy](https://www.meta.com/legal/privacy-policy/).
 
 We will not refuse a deletion request. No law requires us to keep any of this data.
 
@@ -161,25 +151,25 @@ The game itself plays offline. The app uses the network only through Meta Horizo
 
 - **Internet (`INTERNET`):** used only by the Meta Horizon Platform SDK, to reach Meta for purchases and the ownership check.
 
-PoolVision does not request access to the camera, microphone, location, contacts, files outside its own storage, or any advertising identifier.
+This is the only permission PoolVision requests.
 
 ---
 
 ## 11. Third Parties, Advertising and Sharing
 
-PoolVision contains **no advertising, no analytics and no tracking code**. We do not sell, rent, share or transfer your data to anyone. The only other party involved is Meta, which runs Meta Horizon OS, the Meta Horizon Store and the platform features described in section 2.
+PoolVision contains **no advertising, analytics or tracking code**. Your data is never sold, rented or shared for advertising. The only other party involved is Meta, which runs Meta Horizon OS, the Meta Horizon Store and the platform features described in section 2.
 
 ---
 
 ## 12. Children
 
-PoolVision is meant for teens and adults. It never asks for personal details, and it handles the same limited data (section 2) for every user, whatever their age. A parent or guardian can request deletion of a child's data as described in section 7.
+PoolVision is meant for teens and adults. It processes the same limited data (section 2) for every user, whatever their age. A parent or guardian can request deletion of a child's data as described in section 7.
 
 ---
 
 ## 13. Security
 
-We keep no copy of your data on any server. The data on your headset is kept in the app's private storage, which other apps cannot read.
+The data on your headset is kept in the app's private storage, which other apps cannot read. Your user ID and purchase data are processed through Meta's own platform SDK and stored by Meta.
 
 ---
 
