@@ -1,18 +1,24 @@
-# PoolVision Support — Android XR
+# PoolVision Support — Android
 
-PoolVision is a pool and billiards game for Android XR devices, published by Meshy on Google Play.
+PoolVision is a pool and billiards game for Android phones, tablets and Android XR devices, published by Meshy on Google Play.
 Contact: **davinci.dalhi@gmail.com** — we answer within 48 hours.
+
+## Supported devices
+
+Android phones and tablets running Android 12L or later (64-bit), and Android XR headsets, such as the Samsung Galaxy XR.
 
 ## Playing
 
-PoolVision opens as a window in your space. Look and pinch (or point with your hand or a controller) to press, and pinch and move to drag.
+On a phone or tablet, PoolVision fills the screen in landscape; turn the device either way up. Tap to press, and drag with your finger. Swipe in from the edge of the screen only to show the system bars.
 
-- **Aim:** drag on the felt; the cue follows your pointer.
+On a headset, PoolVision opens as a window in your space. Look and pinch (or point with your hand or a controller) to press, and pinch and move to drag.
+
+- **Aim:** drag on the felt; the cue follows your finger or pointer.
 - **Power:** drag down on the power gauge on the left, or pull the cue back, then let go to strike.
 - **Spin:** drag the red ring on the cue ball at the top right: high for follow, low for draw, sides for English.
 - **Ball in hand:** after a foul, drag the cue ball where you want it. After a foul on the break it must stay behind the line.
 - **Calling a pocket:** on tables that require it, press the pocket. You can change your call until you strike.
-- **Pause:** the pause button at the top left, or Back.
+- **Pause:** the pause button at the top left, or Back (on a phone, the back gesture).
 - With a keyboard connected, the space bar takes the shot.
 
 ## Modes
@@ -37,4 +43,4 @@ PoolVision opens as a window in your space. Look and pinch (or point with your h
 
 ## Privacy
 
-See the [PoolVision privacy policy for Android XR](PRIVACY_POLICY_ANDROID_XR.md).
+See the [PoolVision privacy policy for Android](PRIVACY_POLICY_ANDROID_XR.md).
