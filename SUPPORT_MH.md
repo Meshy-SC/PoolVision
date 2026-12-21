@@ -1,5 +1,7 @@
 # PoolVision Support — Meta Quest
 
+> This page has moved: https://meshy-sc.github.io/PoolVision/meta-quest/support/
+
 PoolVision is a pool and billiards game for Meta Quest, published by Meshy.
 Contact: **davinci.dalhi@gmail.com** — we answer within 48 hours.
 
@@ -9,7 +11,7 @@ Contact: **davinci.dalhi@gmail.com** — we answer within 48 hours.
 - **Power:** drag down on the power gauge on the left, or pull the cue back, then let go to strike.
 - **Spin:** drag the red ring on the cue ball at the top right: high for follow, low for draw, sides for English.
 - **Ball in hand:** after a foul, drag the cue ball where you want it. After a foul on the break it must stay behind the line.
-- **Calling a pocket:** on tables that require it, point at the pocket and press. You can change your call until you strike.
+- **Calling a pocket:** you always call the pocket for the 8 ball, and from Table 4 up you call every shot. Point at the pocket and press; you can change your call until you strike.
 - Controllers and hands both work: the trigger or a pinch is a press.
 
 ## Modes
@@ -26,8 +28,7 @@ Contact: **davinci.dalhi@gmail.com** — we answer within 48 hours.
 
 ## Purchases
 
-- If a purchase was interrupted, PoolVision delivers it the next time it starts. You can also choose **Settings → Restore Purchases**.
-- Coins are a currency: coins you have already spent are not restored.
+- If a purchase was interrupted, PoolVision delivers it the next time it starts, or when you choose **Settings → Restore Purchases**. Restore only delivers a coin pack that was paid for but not yet added; coins already added to your balance are a currency and are not restored.
 - Coins, cues and tables bought or won in PoolVision for Apple devices stay there. Nothing transfers between Apple devices and Meta Quest.
 - For a refund, follow Meta's refund policy in the Meta Horizon Store.
 
@@ -37,4 +38,4 @@ Contact: **davinci.dalhi@gmail.com** — we answer within 48 hours.
 
 ## Privacy
 
-See the [PoolVision privacy policy for Meta Quest](PRIVACY_POLICY_MH.md).
+See the [PoolVision privacy policy for Meta Quest](https://meshy-sc.github.io/PoolVision/meta-quest/privacy/).

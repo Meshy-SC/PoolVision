@@ -1,8 +1,10 @@
 # PoolVision Privacy Policy — Meta Quest
 
+> This page has moved: https://meshy-sc.github.io/PoolVision/meta-quest/privacy/
+
 - **App:** PoolVision (on the Meta Horizon Store)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** December 18, 2026
+- **Last updated:** December 21, 2026
 
 ---
 
@@ -12,9 +14,9 @@ PoolVision is free to download, sells coin packs through the Meta Horizon Store 
 
 - your **Meta user ID** for this app (Meta's "User ID" feature)
 - your **PoolVision in-app purchase data**: which coin packs you bought and whether each one has been delivered (Meta's "In-app purchases and/or downloadable content" feature)
-- your **Meta username** (Meta's "User profile" feature), shown next to your scores on the leaderboards
+- your **Meta display name** (or your Meta username if you have no display name) (Meta's "User profile" feature), shown next to your scores on the leaderboards
 - your **Meta friends who also play PoolVision** (Meta's "Friends" feature), to show the leaderboards among your friends
-- your **scores** (your Pool points and your longest win streak against the computer), sent to Meta's leaderboards, where other PoolVision players see them with your Meta username
+- your **scores** (your Pool points and your longest win streak against the computer), sent to Meta's leaderboards, where other PoolVision players see them with your Meta display name
 
 PoolVision uses this data only to show you the coin pack prices, let you buy coin packs, deliver the coins you bought, and run the leaderboards. It also checks with Meta that your copy of the app came from the Meta Horizon Store. Your game progress (coins, cues, tables, settings) is stored on your headset.
 
@@ -28,7 +30,7 @@ PoolVision ("the app") is a pool and billiards game published on the Meta Horizo
 
 Contact: **davinci.dalhi@gmail.com**
 
-This policy covers PoolVision on Meta Quest headsets running Meta Horizon OS (Meta Quest 2, Meta Quest Pro, Meta Quest 3 and Meta Quest 3S). PoolVision for Apple devices has its own policy.
+This policy covers PoolVision on Meta Quest headsets running Meta Horizon OS (Meta Quest 2, Meta Quest Pro, Meta Quest 3 and Meta Quest 3S). PoolVision on other platforms has its own policy.
 
 ---
 
@@ -64,10 +66,10 @@ PoolVision is a window (a "panel") in your headset. Meta Horizon OS turns your c
 PoolVision has two leaderboards: **Pool Points** and **Longest Win Streak**. A win against the computer (Play vs AI or a table) earns 1, 2, 3 or 5 Pool points on Easy, Medium, Hard or Very Hard; a loss earns none, and the table and its stake don't count. Your win streak counts your wins against the computer in a row; a loss, or leaving a match before it ends, ends it. Practice against yourself never counts.
 
 - **What is sent:** when a match against the computer ends, and when the app starts, PoolVision sends your Pool points and your longest win streak to Meta's leaderboards through the Meta Horizon Platform SDK, under your Meta account. Meta keeps your best scores.
-- **What other players see:** your **Meta username** and your scores, on PoolVision's leaderboards: in the app (Menu → Leaderboards), and in any leaderboard view Meta offers on Meta Horizon OS. Meta may also notify your Meta friends who play PoolVision when you pass their score, and notify you when they pass yours.
-- **Your Meta username (User profile):** when you open a leaderboard, the app receives from Meta the usernames of the players on it, yours included, to show them next to the scores. It does not use your profile photo.
-- **Your Meta friends (Friends):** when you choose **Friends** on a leaderboard, the app asks Meta for the board filtered to your Meta friends who also play PoolVision. The app receives only those friends' usernames and scores, never your full friends list.
-- **What it is used for:** only to show the leaderboards. The usernames, scores and friends that the app receives are shown on the screen and are not saved by the app.
+- **What other players see:** your **Meta display name** and your scores, on PoolVision's leaderboards: in the app (Menu → Leaderboards), and in any leaderboard view Meta offers on Meta Horizon OS. Meta may also notify your Meta friends who play PoolVision when you pass their score, and notify you when they pass yours.
+- **Your Meta display name (User profile):** when you open a leaderboard, the app receives from Meta the display names (or, for players without one, the usernames) of the players on it, yours included, to show them next to the scores. It does not use your profile photo.
+- **Your Meta friends (Friends):** when you choose **Friends** on a leaderboard, the app asks Meta for the board filtered to your Meta friends who also play PoolVision. The app receives only those friends' display names and scores, never your full friends list.
+- **What it is used for:** only to show the leaderboards. The display names, scores and friends that the app receives are shown on the screen and are not saved by the app.
 
 ### 2.6 Emails you send us
 
@@ -83,11 +85,11 @@ To keep your game going, the app stores the following in its private storage on 
 - The tables you have unlocked, and when you last collected the daily coins
 - Your wins against the computer by difficulty and your current and longest win streak, from which the leaderboard scores are computed
 - Your sound settings
-- The identifiers of the coin packs already delivered, so that a pack is never added twice
+- The identifiers of the purchases already delivered, so that a pack is never added twice
 
 **Meta cloud backup.** If cloud backup is turned on in your headset's settings, Meta Horizon OS may include this data in the backup Meta keeps for your Meta account, so that it can be restored when you install PoolVision again, on the same headset or another one. Meta runs that backup under [Meta's Privacy Policy](https://www.meta.com/legal/privacy-policy/).
 
-Coins, cues and tables on PoolVision for Apple devices are separate: nothing is shared between the two.
+Coins, cues and tables on PoolVision for other platforms are separate: nothing is shared between them.
 
 ---
 
@@ -100,7 +102,7 @@ If the app crashes, Meta Horizon OS may report it to Meta, and Meta's developer 
 ## 5. Where Your Data Is Stored and Who Can Access It
 
 - **Your Meta user ID and your purchases** are stored by **Meta** on Meta's servers, as part of your Meta account, under [Meta's Privacy Policy](https://www.meta.com/legal/privacy-policy/).
-- **Your leaderboard scores** are stored by **Meta** on Meta's servers, under your Meta account, and shown with your Meta username to other PoolVision players (section 2.5).
+- **Your leaderboard scores** are stored by **Meta** on Meta's servers, under your Meta account, and shown with your Meta display name to other PoolVision players (section 2.5).
 - **Your game progress** (section 3) is stored on your headset, and in Meta's cloud backup if you have it turned on.
 - PoolVision has no servers of its own. The developer can see, in Meta's developer dashboard, the sales of our coin packs and the crash details described in section 4.
 - No data processors, service providers or partners other than Meta have access to this data.
@@ -114,7 +116,7 @@ If the app crashes, Meta Horizon OS may report it to Meta, and Meta's developer 
 | Meta user ID | Processed for each purchase request and each time a score is sent or a leaderboard is opened; kept by Meta as part of your Meta account. |
 | Your purchases | On your Meta account, kept by Meta under Meta's Privacy Policy. |
 | Your leaderboard scores | Kept by Meta on PoolVision's leaderboards until we delete them at your request (section 7) or remove the leaderboards. |
-| Usernames and friends received for the leaderboards | Only while a leaderboard is on screen; not saved. |
+| Display names and friends received for the leaderboards | Only while a leaderboard is on screen; not saved. |
 | Data on your headset (section 3) | Until you uninstall the app. |
 | Emails you send us | While we handle your request (section 2.6). |
 
@@ -130,7 +132,7 @@ You can delete it yourself, immediately: **uninstalling PoolVision** permanently
 
 ### Your user ID, purchase data and leaderboard scores
 
-Email **davinci.dalhi@gmail.com** with the subject **"Data deletion request"**, from any email address, and tell us which data you want deleted. Within **30 days** we delete all data we hold about you, including your entries on PoolVision's leaderboards (give us your Meta username so we can find them) and any emails you have sent us, guide you through deleting the data stored on your headset and in Meta's cloud backup, and confirm the deletion to you by email.
+Email **davinci.dalhi@gmail.com** with the subject **"Data deletion request"**, from any email address, and tell us which data you want deleted. Within **30 days** we delete all data we hold about you, including your entries on PoolVision's leaderboards (give us your Meta display name or username so we can find them) and any emails you have sent us, guide you through deleting the data stored on your headset and in Meta's cloud backup, and confirm the deletion to you by email.
 
 Your user ID and purchase records are also part of your Meta account. You can delete them, together with your Meta account data, with Meta's own tools described in [Meta's Privacy Policy](https://www.meta.com/legal/privacy-policy/).
 
@@ -154,7 +156,7 @@ You can also complain to a data protection authority. In France, that is the CNI
 **Legal basis (for users in the EEA and the UK):**
 
 - We use your Meta user ID and your purchases to deliver what you bought. This is necessary to perform our contract with you.
-- We use your Meta user ID, username, friends who play PoolVision and scores to run the leaderboards you see in the app. This is necessary to provide the game you use, and it is our legitimate interest.
+- We use your Meta user ID, display name, friends who play PoolVision and scores to run the leaderboards you see in the app. This is necessary to provide the game you use, and it is our legitimate interest.
 - The ownership check protects the app from unlicensed copies. This is our legitimate interest.
 - We use your emails because you asked us something. This is also our legitimate interest.
 
@@ -170,7 +172,7 @@ The game itself plays offline. The app uses the network only through Meta Horizo
 
 - **Internet (`INTERNET`):** used only by the Meta Horizon Platform SDK, to reach Meta for purchases, the leaderboards and the ownership check.
 
-This is the only permission PoolVision requests.
+This is the only system permission PoolVision requests.
 
 ---
 
@@ -182,7 +184,7 @@ PoolVision contains **no advertising, analytics or tracking code**. Your data is
 
 ## 12. Children
 
-PoolVision is meant for teens and adults. It processes the same limited data (section 2) for every user, whatever their age. It has no chat and no user-generated content; its only online feature apart from purchases is the leaderboards, which show Meta usernames and scores. A parent or guardian can request deletion of a child's data as described in section 7.
+PoolVision is meant for teens and adults. It processes the same limited data (section 2) for every user, whatever their age. It has no chat and no user-generated content; its only online feature apart from purchases is the leaderboards, which show Meta display names and scores. A parent or guardian can request deletion of a child's data as described in section 7.
 
 ---
 

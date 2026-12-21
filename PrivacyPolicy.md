@@ -1,8 +1,10 @@
 # PoolVision Privacy Policy
 
-**Last Updated:** December 18, 2026
+> This page has moved: https://meshy-sc.github.io/PoolVision/privacy/
 
-This policy covers PoolVision for iPhone, iPad, Mac and Apple Vision Pro. PoolVision on Meta Quest and Android XR has its own policy.
+**Last Updated:** December 21, 2026
+
+This policy covers PoolVision for iPhone, iPad, Mac and Apple Vision Pro. PoolVision on Meta Quest and on Google Play (Android phones, tablets and Android XR) has its own policies.
 
 ## Summary
 
@@ -19,7 +21,7 @@ Your game progress is saved on your device and in your own private iCloud storag
 
 So you can pick up where you left off, PoolVision saves a small amount of game data with Apple's standard preferences system:
 
-- Your coin balance, the cues you own, the cue you play with and the cue the computer plays with
+- Your coin balance, the cues you own, the cue you play with, and a cue setting for the computer opponent
 - The tables you have unlocked, and when you last collected the daily coins
 - Your online record (wins, win streaks, highest table won online)
 - Your wins against the computer by difficulty, and your current and longest win streak, from which the leaderboard scores are computed
@@ -39,7 +41,7 @@ Your game progress is also written to Apple's iCloud key-value storage, so a mat
 
 PoolVision signs in to Apple's Game Center when you open it. Game Center is run by Apple under your Apple Account; you can play every offline mode without it.
 
-- **Online matches.** When you choose Play Online or accept an invitation, Game Center finds an opponent. During the match the two devices exchange the moves of the game (each shot, cue-ball placement and called pocket), the table and stake, your Game Center nickname and the cue you play with. Nothing else is sent, and nothing reaches us.
+- **Online matches.** When you choose Play Online or accept an invitation, Game Center finds an opponent. During the match the two devices exchange what the game needs to stay in step: each shot, cue-ball placement and called pocket, the table and stake, your Game Center nickname, the cue you play with, and technical messages (a version number, a checksum of the table, timeouts, resignations and rematch requests). Nothing reaches us.
 - **Leaderboards.** PoolVision has two Game Center leaderboards. **Pool Points:** a win against the computer earns 1, 2, 3 or 5 points on Easy, Medium, Hard or Very Hard, and a win in a staked online match earns 5; a loss earns none, and the table and stake don't count. **Longest Win Streak:** your most wins in a row against the computer or in staked online matches; a loss, or leaving a match before it ends, ends a streak. Practice against yourself never counts. When a counted match ends, and when the app starts, PoolVision sends these two scores to Game Center. Apple keeps your best scores and shows them with your Game Center nickname to other PoolVision players and to your Game Center friends. Menu → Leaderboards opens Game Center's own leaderboard screen.
 - You can change your nickname, who sees you, and whether you appear on leaderboards in your device's Game Center settings. Apple's handling of Game Center data is governed by [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
 
@@ -75,7 +77,7 @@ PoolVision contains no advertising, no chat and no user-generated content. Onlin
 
 Privacy laws such as the GDPR (Europe and the UK) and the CCPA (California) give you the right to access, correct, export or delete personal data a company holds about you. We hold no personal data about you on any server of ours.
 
-- **On your devices and in iCloud:** deleting the app removes the copy on that device; the iCloud copy is removed when you delete the app from all your devices, or in **Settings → Apple Account → iCloud → Manage Storage**.
+- **On your devices and in iCloud:** deleting the app removes the copy on that device. The copy in your iCloud storage stays with your Apple Account, so it comes back if you install PoolVision again; you can manage your iCloud data in your device's Apple Account settings.
 - **Leaderboard scores:** to have your entries removed from PoolVision's leaderboards, email us with the subject "Data deletion request" and your Game Center nickname; we remove them within 30 days. Apple's own tools for Game Center and your Apple Account are described in Apple's Privacy Policy.
 
 ## Third-Party Services

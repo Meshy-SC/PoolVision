@@ -1,5 +1,7 @@
 # PoolVision Support — Android
 
+> This page has moved: https://meshy-sc.github.io/PoolVision/android-xr/support/
+
 PoolVision is a pool and billiards game for Android phones, tablets and Android XR devices, published by Meshy on Google Play.
 Contact: **davinci.dalhi@gmail.com** — we answer within 48 hours.
 
@@ -9,7 +11,7 @@ Android phones and tablets running Android 10 or later (64-bit), and Android XR 
 
 ## Playing
 
-On a phone or tablet, PoolVision fills the screen in landscape; turn the device either way up. Tap to press, and drag with your finger. Swipe in from the edge of the screen only to show the system bars.
+On a phone or tablet, PoolVision fills the screen. A phone plays in landscape (turn it either way up); a tablet plays in any orientation. Tap to press, and drag with your finger. Swipe in from the edge of the screen only to show the system bars.
 
 On a headset, PoolVision opens as a window in your space. Look and pinch (or point with your hand or a controller) to press, and pinch and move to drag.
 
@@ -17,7 +19,7 @@ On a headset, PoolVision opens as a window in your space. Look and pinch (or poi
 - **Power:** drag down on the power gauge on the left, or pull the cue back, then let go to strike.
 - **Spin:** drag the red ring on the cue ball at the top right: high for follow, low for draw, sides for English.
 - **Ball in hand:** after a foul, drag the cue ball where you want it. After a foul on the break it must stay behind the line.
-- **Calling a pocket:** on tables that require it, press the pocket. You can change your call until you strike.
+- **Calling a pocket:** you always call the pocket for the 8 ball, and from Table 4 up you call every shot. Press the pocket; you can change your call until you strike.
 - **Pause:** the pause button at the top left, or Back (on a phone, the back gesture).
 - With a keyboard connected, the space bar takes the shot.
 
@@ -36,11 +38,11 @@ On a headset, PoolVision opens as a window in your space. Look and pinch (or poi
 ## Purchases
 
 - If a purchase was interrupted, PoolVision delivers it the next time it starts. You can also choose **Settings → Restore Purchases**.
-- Coins are a currency: once a pack is delivered, its coins are part of your saved game. Coins you have already spent are not restored.
+- Restore only delivers a coin pack that was paid for but not yet added. Once a pack is delivered, its coins are part of your saved game; coins already added to your balance are a currency and are not restored.
 - Your saved game, coins included, lives on your device. If backup is on for your Google account, Android backs it up and it comes back when you install PoolVision again; without backup, uninstalling the app deletes it.
 - Coins, cues and tables in PoolVision on other platforms stay there. Nothing transfers between platforms.
 - For a refund, see Google Play's refund policy: [support.google.com/googleplay/answer/2479637](https://support.google.com/googleplay/answer/2479637).
 
 ## Privacy
 
-See the [PoolVision privacy policy for Android](PRIVACY_POLICY_ANDROID_XR.md).
+See the [PoolVision privacy policy for Android](https://meshy-sc.github.io/PoolVision/android-xr/privacy/).

@@ -1,8 +1,10 @@
 # PoolVision Privacy Policy — Android
 
+> This page has moved: https://meshy-sc.github.io/PoolVision/android-xr/privacy/
+
 - **App:** PoolVision (on Google Play, for Android phones, tablets and Android XR devices)
 - **Publisher:** Meshy (Ahmed Dalhi)
-- **Last updated:** December 19, 2026
+- **Last updated:** December 21, 2026
 
 ---
 
@@ -36,7 +38,7 @@ What happens:
 
 - **Payment** happens entirely in Google Play's own purchase screen, with your Google account. We never see or receive your payment details, your name, your email address or your billing address.
 - **What the app receives from Google Play, on your device:** the prices of the coin packs in your currency, and a purchase reference for each coin pack you buy that has not been delivered yet.
-- **How it is used:** to add the coins of each pack to your balance exactly once, and then to tell Google Play that the pack was delivered. If a purchase is interrupted, the app delivers it the next time it starts, or when you choose **Settings → Restore Purchases**. The app does not send this information anywhere else.
+- **How it is used:** to add the coins of each pack to your balance exactly once, and then to tell Google Play that the pack was delivered. If a purchase is interrupted, the app delivers it the next time it starts, or when you choose **Settings → Restore Purchases**. Apart from Android's backup (section 3), the app does not send this information anywhere else.
 
 The app talks to Google Play through the Google Play Billing library, which is Google's code inside the app. Google handles purchases, and anything that library reports to Google, under [Google's Privacy Policy](https://policies.google.com/privacy).
 
@@ -71,11 +73,11 @@ To keep your game going, the app saves the following in its private storage on y
 
 - Your coin balance, the cues you own and the cue you play with
 - The tables you have unlocked, and when you last collected the daily coins
-- Your Pool points and longest win streak, and the current streak
+- Your wins against the computer by difficulty and your current and longest win streak, from which the leaderboard scores are computed
 - Your sound settings
-- The identifiers of the coin packs already delivered, so that a pack is never added twice
+- The purchase references of the coin packs already delivered, so that a pack is never added twice
 
-**Android backup.** If backup is turned on for your Google account, Android may include your saved game and your sound settings in the backup Google keeps for you, so that they can be restored when you install PoolVision again, on the same device or another one. Google runs that backup under [Google's Privacy Policy](https://policies.google.com/privacy).
+**Android backup.** If backup is turned on for your Google account, Android may include your saved game, your sound settings and the list of delivered purchase references in the backup Google keeps for you, so that they can be restored when you install PoolVision again, on the same device or another one. Google runs that backup under [Google's Privacy Policy](https://policies.google.com/privacy).
 
 Coins, cues and tables on PoolVision for other platforms are separate: nothing is shared between them.
 
