@@ -2,7 +2,7 @@
 
 > This page has moved: https://meshy-sc.github.io/PoolVision/privacy/
 
-**Last Updated:** December 21, 2026
+**Last Updated:** December 24, 2026
 
 This policy covers PoolVision for iPhone, iPad, Mac and Apple Vision Pro. PoolVision on Meta Quest and on Google Play (Android phones, tablets and Android XR) has its own policies.
 
@@ -28,6 +28,8 @@ So you can pick up where you left off, PoolVision saves a small amount of game d
 - Your sound and haptics settings, and the coin packs already delivered, so that a pack is never added twice
 
 It contains nothing that identifies you, and we have no way to see it.
+
+**Review prompt.** After several matches won in a row, the App may ask Apple to show its own review prompt. What you enter there goes to Apple and is shown publicly there, under its rules; the App never sees it. To choose the moment, the App keeps on your device only: the number of matches you have won in a row, on how many days you have played and the last of them, and which version last asked for a review and when.
 
 ## Your Progress on Your Other Devices (iCloud)
 
@@ -69,9 +71,21 @@ We do not track you. PoolVision does not use the Advertising Identifier (IDFA), 
 
 All of this is controlled by Apple and by your device settings (**Settings → Privacy & Security → Analytics & Improvements**), and covered by [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
 
+## Your Age Range (iPhone and iPad)
+
+Some places have a law that makes app stores tell apps a user's age range (California, from January 1, 2027). When it starts on iPhone or iPad, the App asks iOS whether such a law applies to you. Where none does, the App asks nothing more.
+
+- **What the App receives:** where a law applies, the App asks for your age range through Apple's Declared Age Range service. Depending on your Apple Account, iOS may first ask you, or a parent in your Family Sharing group, whether to share it. The App receives a range (such as under 13, 13 to 15, 16 to 17, or 18 and over), never your date of birth or your exact age.
+- **How it is used:** for a player under 13, Game Center online matches (Play Online and invitations) and leaderboards are off and the App never asks for a review. Playing a friend during a FaceTime call still works. For everyone else, and when no range is shared, nothing changes.
+- **How long it is kept:** only in the App's memory, until it closes. It is never saved, never sent to us or to anyone else, and never used for advertising or statistics.
+
+Apple handles your age information under [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
+
 ## Children's Privacy
 
 PoolVision contains no advertising, no chat and no user-generated content. Online matches show only Game Center nicknames, and leaderboards show only Game Center nicknames and scores. Parents can limit Game Center and in-app purchases with Screen Time.
+
+Where iOS tells the App that a player is under 13, Game Center online matches, the leaderboards and the review prompt are off (see "Your Age Range").
 
 ## Your Control and Your Rights
 

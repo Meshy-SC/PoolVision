@@ -42,6 +42,9 @@ A: Two ways, whichever feels natural. Drag the power bar on the left side of the
 **Q: How do I put spin on the ball?**
 A: Use the cue ball in the top-right corner. Drag the red ring away from centre to choose where the tip strikes: above centre for follow, below for draw, to either side for side spin (English). Spin decides where the cue ball finishes after contact, which is how you set up your next shot.
 
+**Q: How do I play on Apple Vision Pro?**
+A: From version 26.0.11, the table stands in your room; drag the bar under it to move it. Look at the cloth, pinch and move your hand to turn the cue. Look at the cue behind the cue ball, pinch, draw it back and let go to strike. After a foul, pinch the cue ball and move it where you want it. The small bar in front of the table has the score, the pause button, the cues and the ball that sets the spin. There is no power bar: how far you draw the cue is the power. In earlier versions the game is a window: look at the table, pinch and drag to aim, and draw the cue or the power bar back, as on iPad.
+
 **Q: What are the aim lines?**
 A: They project the path of your shot before you commit. On the higher table tiers they're switched off, so you're reading the angles yourself.
 
