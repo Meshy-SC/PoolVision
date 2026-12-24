@@ -86,6 +86,9 @@ To keep your game going, the app stores the following in its private storage on 
 - Your wins against the computer by difficulty and your current and longest win streak, from which the leaderboard scores are computed
 - Your sound settings
 - The identifiers of the purchases already delivered, so that a pack is never added twice
+- For the review prompt: the number of matches you have won in a row, on how many days you have played and the last of them, and which version last asked for a review and when; also how long you have played in all, because Meta asks for 10 minutes first
+
+**Review prompt.** After several matches won in a row, the app may ask Meta to show its own review prompt. What you enter there goes to Meta and is shown publicly there, under its rules.
 
 **Meta cloud backup.** If cloud backup is turned on in your headset's settings, Meta Horizon OS may include this data in the backup Meta keeps for your Meta account, so that it can be restored when you install PoolVision again, on the same headset or another one. Meta runs that backup under [Meta's Privacy Policy](https://www.meta.com/legal/privacy-policy/).
 
