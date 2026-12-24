@@ -13,7 +13,7 @@ Android phones and tablets running Android 10 or later (64-bit), and Android XR 
 
 On a phone or tablet, PoolVision fills the screen. A phone plays in landscape (turn it either way up); a tablet plays in any orientation. Tap to press, and drag with your finger. Swipe in from the edge of the screen only to show the system bars.
 
-On a headset, PoolVision opens as a window in your space. Look and pinch (or point with your hand or a controller) to press, and pinch and move to drag.
+On a headset, the pool table stands in your room, with no window around it. Look and pinch (or point with your hand or a controller) to press, and pinch and move to drag. Move the table by its handle. The small bar in front of it has the score, the pause button, the cues and the ball that sets the spin. There is no power gauge there: draw the cue back and let go, and how far you draw it is the power.
 
 - **Aim:** drag on the felt; the cue follows your finger or pointer.
 - **Power:** drag down on the power gauge on the left, or pull the cue back, then let go to strike.

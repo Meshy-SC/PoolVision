@@ -25,7 +25,7 @@ footer { max-width: 860px; margin: 0 auto; padding: 0 16px 32px; color: #59636e;
 <ul>
 <li><strong>App:</strong> PoolVision (on Google Play, for Android phones, tablets and Android XR devices)</li>
 <li><strong>Publisher:</strong> Meshy (Ahmed Dalhi)</li>
-<li><strong>Last updated:</strong> December 21, 2026</li>
+<li><strong>Last updated:</strong> December 24, 2026</li>
 </ul>
 <hr>
 <h2>Summary</h2>
@@ -47,10 +47,10 @@ footer { max-width: 860px; margin: 0 auto; padding: 0 16px 32px; color: #59636e;
 <li><strong>What the app receives from Google Play, on your device:</strong> the prices of the coin packs in your currency, and a purchase reference for each coin pack you buy that has not been delivered yet.</li>
 <li><strong>How it is used:</strong> to add the coins of each pack to your balance exactly once, and then to tell Google Play that the pack was delivered. If a purchase is interrupted, the app delivers it the next time it starts, or when you choose <strong>Settings → Restore Purchases</strong>. Apart from Android's backup (section 3), the app does not send this information anywhere else.</li>
 </ul>
-<p>The app talks to Google Play through the Google Play Billing library, which is Google's code inside the app. Google handles purchases, and anything that library reports to Google, under <a href="https://policies.google.com/privacy" rel="nofollow">Google's Privacy Policy</a>.</p>
+<p>The app talks to Google Play through the Google Play Billing library, which is Google's code inside the app. Google handles purchases, and anything that library reports to Google, under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
 <h3>2.2 Touch, eyes, hands and controllers</h3>
 <p>On a phone or tablet, the app receives where you touch and drag on its screen, so that you can aim, set the power and spin, call pockets and press buttons.</p>
-<p>On an Android XR headset, PoolVision is a window in your space. Android XR turns where you look and pinch (or point with your hand or a controller) into taps and drags on that window, as on a touch screen: the app only receives where on its window you point, press and drag, for the same purposes. The app does not read where your eyes look, your head position, your hands, your room or any camera image: Android XR keeps those to itself.</p>
+<p>On an Android XR headset, the pool table stands in your room. When you point at the table or its buttons, pinch or press, and drag, Android XR gives the app that pointer: where it starts and the direction it points in, whether you use your eyes and a pinch, your hand or a controller. The app uses it for the same purposes. It does not ask for eye tracking, hand tracking, your head position, a scan of your room or any camera image, and has no permission for them.</p>
 <p>On every device, this is used on the spot and is never saved or sent.</p>
 <h3>2.3 Leaderboards (Google Play Games)</h3>
 <p>PoolVision has two leaderboards: <strong>Pool Points</strong> (each win against the computer earns 1, 2, 3 or 5 points, by difficulty from Easy to Very Hard; a loss earns none) and <strong>Longest Win Streak</strong> (your most wins in a row). These are the numbers the game shows on its menu.</p>
@@ -60,9 +60,17 @@ footer { max-width: 860px; margin: 0 auto; padding: 0 16px 32px; color: #59636e;
 <li><strong>What other players see:</strong> your scores with your Play Games profile name and picture, on PoolVision's leaderboards in Google's Play Games screens, according to your Play Games profile's visibility settings.</li>
 <li><strong>On your device:</strong> the app does not save the leaderboards or other players' names.</li>
 </ul>
-<p>Google processes your Play Games profile, player ID and scores under <a href="https://policies.google.com/privacy" rel="nofollow">Google's Privacy Policy</a> and the Play Games settings of your Google account.</p>
+<p>Google processes your Play Games profile, player ID and scores under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and the Play Games settings of your Google account.</p>
 <h3>2.4 Emails you send us</h3>
 <p>If you email us for support or to request deletion, we receive your email address, your message, and anything you include. We use it only to answer you or to handle your request. Your email passes through our email provider. We keep it only while we handle your request. For deletion requests, we delete your email once we have confirmed the deletion to you.</p>
+<h3>2.5 Your age range (Google Play)</h3>
+<p>Some places have a law that makes app stores tell apps a user's age range (California, from January 1, 2027). When it starts, the app asks Google Play whether such a law applies to you. Where none does, the app asks nothing more.</p>
+<ul>
+<li><strong>What the app receives:</strong> where a law applies, the app asks Google Play for your age range. Depending on your Google Play settings, Google may first ask you whether to share it. The app receives a range (such as 0 to 12, 13 to 15, 16 to 17, or 18 and over), never your date of birth or your exact age.</li>
+<li><strong>How it is used:</strong> for a player under 13, the leaderboards are off (no scores are sent and the button is not shown) and the app never asks for a review. For everyone else, and when no range is shared, nothing changes.</li>
+<li><strong>How long it is kept:</strong> only in the app's memory, until it closes. It is never saved, never sent to us or to anyone else, and never used for advertising or statistics.</li>
+</ul>
+<p>Google handles your age information under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
 <hr>
 <h2>3. Data That Stays on Your Device</h2>
 <p>To keep your game going, the app saves the following in its private storage on your device. <strong>It never leaves your device (except in Android's backup, below), and we cannot see it.</strong> Only your Pool points and longest win streak also go to Google Play Games, if you are signed in (section 2.3).</p>
@@ -72,8 +80,10 @@ footer { max-width: 860px; margin: 0 auto; padding: 0 16px 32px; color: #59636e;
 <li>Your wins against the computer by difficulty and your current and longest win streak, from which the leaderboard scores are computed</li>
 <li>Your sound settings</li>
 <li>The purchase references of the coin packs already delivered, so that a pack is never added twice</li>
+<li>For the review prompt: the number of matches you have won in a row, on how many days you have played and the last of them, and which version last asked for a review and when</li>
 </ul>
-<p><strong>Android backup.</strong> If backup is turned on for your Google account, Android may include your saved game, your sound settings and the list of delivered purchase references in the backup Google keeps for you, so that they can be restored when you install PoolVision again, on the same device or another one. Google runs that backup under <a href="https://policies.google.com/privacy" rel="nofollow">Google's Privacy Policy</a>.</p>
+<p><strong>Review prompt.</strong> After several matches won in a row, the app may ask Google Play to show its own review prompt. What you enter there goes to Google Play and is shown publicly there, under its rules; the app never sees it.</p>
+<p><strong>Android backup.</strong> If backup is turned on for your Google account, Android may include your saved game, your sound settings and the list of delivered purchase references in the backup Google keeps for you, so that they can be restored when you install PoolVision again, on the same device or another one. Google runs that backup under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
 <p>Coins, cues and tables on PoolVision for other platforms are separate: nothing is shared between them.</p>
 <hr>
 <h2>4. Data We Do Not Collect</h2>
@@ -90,14 +100,14 @@ footer { max-width: 860px; margin: 0 auto; padding: 0 16px 32px; color: #59636e;
 <hr>
 <h2>5. Where Your Data Is Stored and Who Can Access It</h2>
 <ul>
-<li><strong>Your purchases</strong> are stored by <strong>Google</strong>, as part of your Google account, under <a href="https://policies.google.com/privacy" rel="nofollow">Google's Privacy Policy</a>.</li>
+<li><strong>Your purchases</strong> are stored by <strong>Google</strong>, as part of your Google account, under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</li>
 <li><strong>Your leaderboard scores</strong> are stored by <strong>Google</strong> with your Play Games profile, and shown to other players (section 2.3).</li>
 <li>PoolVision has <strong>no servers, no database and no user accounts</strong> of its own. We (the developer) do not receive your identity or your list of purchases. Google Play Console shows us order records for our coin packs (an order number, the item, the price and the country) and the crash details described in section 4.</li>
 <li>We do not use any data processors, service providers or partners that can access this data.</li>
 </ul>
 <hr>
 <h2>6. How Long We Keep Data</h2>
-<markdown-accessiblity-table><table role="table">
+<table>
 <thead>
 <tr>
 <th>Data</th>
@@ -122,18 +132,22 @@ footer { max-width: 860px; margin: 0 auto; padding: 0 16px 32px; color: #59636e;
 <td>Kept by Google with your Play Games profile until you delete your Play Games data (section 7).</td>
 </tr>
 <tr>
+<td>Your age range</td>
+<td>Not kept: in the app's memory until it closes (section 2.5).</td>
+</tr>
+<tr>
 <td>Emails you send us</td>
 <td>While we handle your request (section 2.4).</td>
 </tr>
 </tbody>
-</table></markdown-accessiblity-table>
+</table>
 <hr>
 <h2>7. Requesting Data Deletion</h2>
 <p><strong>All users, in every country, can ask us to delete their data at any time. It is free, and you do not have to give a reason.</strong></p>
 <h3>Data on your device</h3>
 <p>You can delete it yourself, immediately: <strong>uninstalling PoolVision</strong>, or clearing its storage in the device's settings, permanently deletes all of the app's data from your device. If Android backup is on, you can delete PoolVision's backup in your Google account's backup settings, or it can be restored when you install the app again.</p>
 <h3>Data held by Google</h3>
-<p>Your purchases are part of your Google account. You can manage or delete the data Google holds about your account with Google's own tools, described in <a href="https://policies.google.com/privacy" rel="nofollow">Google's Privacy Policy</a>. We hold no copy of this data.</p>
+<p>Your purchases are part of your Google account. You can manage or delete the data Google holds about your account with Google's own tools, described in <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>. We hold no copy of this data.</p>
 <h3>Your leaderboard scores</h3>
 <p>Your scores belong to your Play Games profile. You can delete your Play Games data for PoolVision, or your whole Play Games profile, in your Google account's Play Games settings.</p>
 <h3>Ask us</h3>
@@ -149,7 +163,7 @@ footer { max-width: 860px; margin: 0 auto; padding: 0 16px 32px; color: #59636e;
 <li>stop or restrict using it</li>
 </ul>
 <p>Email <strong><a href="mailto:davinci.dalhi@gmail.com">davinci.dalhi@gmail.com</a></strong>. We answer within 30 days, free of charge.</p>
-<p>You can also complain to a data protection authority. In France, that is the CNIL (<a href="https://www.cnil.fr" rel="nofollow">cnil.fr</a>). Elsewhere, contact your local authority.</p>
+<p>You can also complain to a data protection authority. In France, that is the CNIL (<a href="https://www.cnil.fr">cnil.fr</a>). Elsewhere, contact your local authority.</p>
 <p><strong>Legal basis (for users in the EEA and the UK):</strong></p>
 <ul>
 <li>We use your purchases to deliver what you bought. This is necessary to perform our contract with you.</li>
@@ -158,11 +172,11 @@ footer { max-width: 860px; margin: 0 auto; padding: 0 16px 32px; color: #59636e;
 </ul>
 <hr>
 <h2>9. Network Activity</h2>
-<p>The game itself plays offline and opens no network connection of its own. The app uses the network only through Google Play: the Google Play Billing library, for purchases (prices, Google Play's purchase screen, the list of undelivered coin packs, and marking packs as delivered, section 2.1), and the Google Play Games Services library, for the leaderboards (section 2.3).</p>
+<p>The game itself plays offline and opens no network connection of its own. The app uses the network only through Google Play: the Google Play Billing library, for purchases (prices, Google Play's purchase screen, the list of undelivered coin packs, and marking packs as delivered, section 2.1), and the Google Play Games Services library, for the leaderboards (section 2.3). When it starts, it also asks Google Play whether an age law applies to you (section 2.5).</p>
 <hr>
 <h2>10. System Permissions</h2>
 <ul>
-<li><strong>Google Play billing (<code class="notranslate">com.android.vending.BILLING</code>), Internet (<code class="notranslate">INTERNET</code>) and network state (<code class="notranslate">ACCESS_NETWORK_STATE</code>):</strong> added by the Google Play Billing and Google Play Games Services libraries, used only for purchases and the leaderboards with Google Play.</li>
+<li><strong>Google Play billing (<code>com.android.vending.BILLING</code>), Internet (<code>INTERNET</code>) and network state (<code>ACCESS_NETWORK_STATE</code>):</strong> added by the Google Play Billing and Google Play Games Services libraries, used only for purchases, the leaderboards and the age range with Google Play.</li>
 </ul>
 <p>PoolVision does not request access to the camera, microphone, location, contacts, files outside its own storage, or any advertising identifier.</p>
 <hr>
@@ -170,7 +184,7 @@ footer { max-width: 860px; margin: 0 auto; padding: 0 16px 32px; color: #59636e;
 <p>PoolVision contains <strong>no advertising, no analytics and no tracking code</strong>. We do not sell or rent your data. The only other party involved is Google, which runs Android, Android XR, Google Play, Google Play Billing and Google Play Games as described in section 2; your scores are shown to other players on Play Games (section 2.3).</p>
 <hr>
 <h2>12. Children</h2>
-<p>PoolVision is meant for teens and adults. It never asks for personal details, and it handles the same limited data (section 2) for every user, whatever their age. A parent or guardian can request deletion of a child's data as described in section 7.</p>
+<p>PoolVision is meant for teens and adults. It never asks for personal details, and it handles the same limited data (section 2) for every user, whatever their age, with one exception: where Google Play tells the app that a player is under 13, the leaderboards and the review prompt are off (section 2.5). A parent or guardian can request deletion of a child's data as described in section 7.</p>
 <hr>
 <h2>13. Security</h2>
 <p>We keep no copy of your data on any server; your leaderboard scores are stored by Google (section 2.3). The data on your device is kept in the app's private storage, which other apps cannot read.</p>
